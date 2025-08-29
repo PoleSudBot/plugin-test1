@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: nonebot-plugin-test1
+Version: 0.2.1
+Summary: NoneBot tesy
+Author-email: KomoriDev <mute231010@gmail.com>
+License: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: nonebot2>=2.2.0
+
+# plugin-test1
+123
